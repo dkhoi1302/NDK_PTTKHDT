@@ -1,0 +1,917 @@
+/* ===== GRID ===== */
+.shopee-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ===== FULL WIDTH BANNER ===== */
+.home-banner-section {
+  width: 100%;
+  padding: 0;
+}
+
+.banner-carousel {
+  width: 100%;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* caption */
+.banner-caption {
+  bottom: 20%;
+}
+
+/* nút trái phải */
+.banner-carousel .carousel-control-prev,
+.banner-carousel .carousel-control-next {
+  width: 60px;
+  height: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .banner-img {
+    height: 350px;
+  }
+}
+
+@media (max-width: 576px) {
+  .banner-img {
+    height: 220px;
+  }
+}
+
+/* ===== CARD ===== */
+.shopee-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: 0.3s;
+}
+
+.shopee-card:hover {
+  transform: translateY(-5px);
+}
+
+/* badge */
+.product-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #d70018;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  z-index: 2;
+}
+
+/* ===== IMAGE ===== */
+.shopee-image-wrap {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  background: #f5f5f5;
+  position: relative;
+}
+
+.shopee-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== CONTENT ===== */
+.shopee-info {
+  padding: 12px;
+}
+
+.shopee-name {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.shopee-desc {
+  font-size: 13px;
+  color: #666;
+  height: 36px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.shopee-rating {
+  color: #f5a623;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.shopee-old-price {
+  font-size: 12px;
+  color: #888;
+  text-decoration: line-through;
+}
+
+.discount-tag {
+  color: red;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.shopee-price {
+  color: #d70018;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.shopee-stock {
+  font-size: 12px;
+  color: #444;
+  margin-top: 4px;
+}
+
+/* ===== BUTTON ===== */
+.shopee-bottom {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shopee-hot {
+  font-size: 11px;
+  color: red;
+  font-weight: bold;
+}
+
+.buy-now-btn {
+  background: #d70018;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.buy-now-btn:hover {
+  background: #b80014;
+  color: #fff;
+}
+
+/* ===== FOOTER GIVRAL ===== */
+.footer-givral {
+  background: linear-gradient(135deg, #d5001c, #c40018);
+  color: #fff;
+}
+
+.footer-givral p,
+.footer-givral a,
+.footer-givral h4 {
+  color: #fff;
+}
+
+.footer-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 25px;
+}
+
+.footer-menu a {
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.footer-menu a:hover {
+  color: #ffd6d6;
+}
+
+.footer-line {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.footer-social a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #c62828;
+  color: #fff !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  transform: translateY(-3px);
+  background: #ffe3e3;
+}
+
+.footer-bottom-links a {
+  transition: 0.3s;
+}
+
+.footer-bottom-links a:hover {
+  color: #ffd6d6;
+}
+
+/* ===== NÚT LIÊN HỆ NỔI ===== */
+.floating-contact {
+  position: fixed;
+  right: 18px;
+  bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 9999;
+}
+
+.float-btn {
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transition: all 0.25s ease;
+  overflow: hidden;
+}
+
+.float-btn:hover {
+  transform: translateY(-3px);
+}
+
+.messenger-btn {
+  background: #1877f2;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 28px;
+}
+
+.zalo-btn {
+  background: #ffffff;
+  border-radius: 50%;
+  border: 1px solid #d9d9d9;
+}
+
+.zalo-btn span {
+  color: #1565ff;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: Arial, sans-serif;
+}
+
+.phone-btn {
+  background: #c8102e;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 24px;
+}
+
+.back-top-btn {
+  background: linear-gradient(180deg, #d90a2c, #b80022);
+  color: #fff;
+  flex-direction: column;
+  gap: 0;
+  border-radius: 8px;
+  width: 58px;
+  height: 58px;
+}
+
+.back-top-btn i {
+  font-size: 14px;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .floating-contact {
+    right: 10px;
+    bottom: 18px;
+    gap: 10px;
+  }
+
+  .float-btn {
+    width: 50px;
+    height: 50px;
+  }
+
+  .messenger-btn {
+    font-size: 24px;
+  }
+
+  .zalo-btn span {
+    font-size: 16px;
+  }
+
+  .phone-btn {
+    font-size: 20px;
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .shopee-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .shopee-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== NAV MENU NGANG ===== */
+.top-category-nav {
+  background: #f3efe6;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+  z-index: 1000;
+}
+
+.top-category-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  min-height: 58px;
+}
+
+/* link menu ngang */
+.top-category-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.top-category-links a,
+.mega-menu-trigger {
+  text-decoration: none;
+  color: #111;
+  font-size: 16px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.top-category-links a:hover,
+.mega-menu-trigger:hover {
+  color: #c8102e;
+}
+
+/* ===== MEGA MENU ===== */
+.mega-menu-wrapper {
+  position: static;
+  display: flex;
+  align-items: center;
+  height: 58px;
+}
+
+.mega-menu-box {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #d5001c, #c40018);
+  padding: 45px 0;
+  display: none;
+  z-index: 9999;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.mega-menu-wrapper:hover .mega-menu-box {
+  display: block;
+}
+
+.mega-menu-content {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 0.8fr;
+  gap: 50px;
+}
+
+.mega-col {
+  min-width: 0;
+}
+
+.mega-col h4 {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.mega-col a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.mega-col a:hover {
+  color: #ffe3e3;
+  text-decoration: underline;
+}
+
+.mega-col-left {
+  border-right: 1px dashed rgba(255, 255, 255, 0.4);
+  padding-right: 35px;
+}
+
+.mega-col-left a {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.mega-social {
+  display: flex;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.mega-social a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fff;
+  color: #d5001c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.mega-social a:hover {
+  background: #f5f5f5;
+}
+
+@media (max-width: 991px) {
+  .top-category-container {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .top-category-links {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .mega-menu-box {
+    position: static;
+    width: 100%;
+  }
+
+  .mega-menu-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .mega-col-left {
+    border-right: none;
+    padding-right: 0;
+  }
+}
+
+/* ===== CHATBOT ===== */
+#chatbot-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 90px;
+  background: #c8102e;
+  color: #fff;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  transition: 0.25s;
+}
+
+#chatbot-toggle:hover {
+  transform: scale(1.1);
+}
+
+#chatbot-box {
+  position: fixed;
+  bottom: 90px;
+  right: 90px;
+  width: 320px;
+  background: #fff;
+  border-radius: 16px;
+  display: none;
+  flex-direction: column;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.chatbot-header {
+  background: #c8102e;
+  color: #fff;
+  padding: 12px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#chatbot-close {
+  cursor: pointer;
+}
+
+#chatbot-messages {
+  height: 260px;
+  overflow-y: auto;
+  padding: 10px;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+.chatbot-input {
+  display: flex;
+  border-top: 1px solid #eee;
+}
+
+.chatbot-input input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+
+.chatbot-input button {
+  background: #c8102e;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.user-msg {
+  text-align: right;
+  margin: 6px 0;
+}
+
+.user-msg span {
+  background: #c8102e;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 12px;
+  display: inline-block;
+  max-width: 80%;
+}
+
+.bot-msg {
+  text-align: left;
+  margin: 6px 0;
+}
+
+.bot-msg span {
+  background: #eee;
+  padding: 6px 10px;
+  border-radius: 12px;
+  display: inline-block;
+  max-width: 80%;
+}
+
+/* ===== USER DROPDOWN ===== */
+.user-hover {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.user-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.user-avatar:hover {
+  transform: translateY(-1px);
+}
+
+.user-menu {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: 0;
+  width: 210px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 12px 0;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.25s ease;
+  z-index: 10000;
+  overflow: hidden;
+  text-align: center;
+}
+
+.user-menu::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: 22px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  transform: rotate(45deg);
+  box-shadow: -3px -3px 8px rgba(0, 0, 0, 0.03);
+}
+
+.user-hover:hover .user-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.user-name {
+  display: block;
+  padding: 8px 18px 14px;
+  margin: 0 16px 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f2937;
+  border-bottom: 1px solid #ececec;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.user-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: calc(100% - 24px);
+  margin: 0 auto;
+  padding: 11px 14px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 12px;
+  transition: all 0.22s ease;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.user-menu a + a {
+  margin-top: 6px;
+}
+
+.menu-link {
+  color: #111827;
+  background: #fff;
+}
+
+.menu-link:hover {
+  background: #fff1f2;
+  color: #c8102e;
+  transform: translateY(-1px);
+}
+
+.logout-btn {
+  color: #111827;
+  background: #fff;
+}
+
+.logout-btn:hover {
+  background: #fff1f2;
+  color: #c8102e;
+  transform: translateY(-1px);
+}
+
+.menu-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* ===== CART ===== */
+.open-cart-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#cart-icon {
+  transition: transform 0.25s ease;
+}
+
+.open-cart-btn:hover #cart-icon {
+  transform: translateY(-2px);
+}
+
+/* ===== PRODUCT DISABLED ===== */
+.product-disabled {
+  filter: grayscale(80%);
+  opacity: 0.75;
+}
+
+/* Vòng tròn trạng thái ở giữa ảnh */
+.product-status-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: #c8102e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 5;
+}
+
+/* Nút không khả dụng */
+.disabled-btn {
+  background: #cccccc !important;
+  color: #666666 !important;
+  cursor: not-allowed;
+  border: none;
+}
+
+/* ===== KHỐI KẾT NỐI FOOTER ===== */
+.footer-social {
+  margin-top: 10px;
+  color: #fff;
+}
+
+.footer-social h4 {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  line-height: 1.3;
+}
+
+.footer-social .social-icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.footer-social .social-icons a {
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  color: #c9001c !important;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 22px;
+  line-height: 1;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.footer-social .social-icons a:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.22);
+  background: #fff5f5;
+  color: #b80019 !important;
+}
+
+.footer-social .social-icons a:active {
+  transform: scale(0.92);
+}
+
+.footer-social .social-icons a i {
+  font-size: 22px;
+}
+
+/* Zalo trong footer - scope riêng để không đụng nút nổi */
+.footer-social .social-icons .zalo-btn {
+  width: auto;
+  min-width: 72px;
+  padding: 0 16px;
+  border-radius: 999px !important;
+  font-size: 15px;
+  font-weight: 700;
+  background: #ffffff !important;
+  color: #1565ff !important;
+  border: none;
+}
+
+.footer-social .social-icons .zalo-btn:hover {
+  background: #eaf2ff !important;
+  color: #0d57e6 !important;
+}
+
+.footer-social .social-icons .zalo-btn:active {
+  transform: scale(0.95);
+}
+
+.disabled-link {
+  pointer-events: none;
+  cursor: default;
+}
+
+/* ===== RESPONSIVE FOOTER SOCIAL ===== */
+@media (max-width: 768px) {
+  .footer-social {
+    margin-top: 18px;
+  }
+
+  .footer-social h4 {
+    font-size: 24px;
+    margin-bottom: 14px;
+  }
+
+  .footer-social .social-icons {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .footer-social .social-icons a {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+  }
+
+  .footer-social .social-icons a i {
+    font-size: 20px;
+  }
+
+  .footer-social .social-icons .zalo-btn {
+    min-width: 66px;
+    padding: 0 14px;
+    font-size: 14px;
+  }
+
+  #chatbot-box {
+    right: 10px;
+    width: calc(100% - 20px);
+    bottom: 80px;
+  }
+
+  .user-menu {
+    width: 190px;
+    right: -10px;
+  }
+
+  .user-name {
+    font-size: 15px;
+  }
+
+  .user-menu a {
+    font-size: 14px;
+  }
+}
